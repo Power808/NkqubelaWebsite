@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Nkqubela Technologies</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dark:bg-darkmode">
+    <div id="header-placeholder"></div>
+
+    <main class="pt-32">
+        <section class="py-20">
+            <div class="container overflow-hidden">
+                <div class="grid lg:grid-cols-12 gap-12">
+                    <!-- Sidebar -->
+                    <aside class="lg:col-span-3 hidden lg:block">
+                        <div class="sticky top-32 space-y-8">
+                            <h4 class="font-bold text-xl dark:text-white">Documentation</h4>
+                            <nav class="flex flex-col space-y-2">
+                                <a href="#intro"
+                                    class="px-4 py-2 rounded-lg bg-primary/10 text-primary font-bold">Introduction</a>
+                                <a href="#structure"
+                                    class="px-4 py-2 rounded-lg text-SlateBlueText dark:text-darktext hover:bg-gray-100 dark:hover:bg-dark_input transition-colors">File
+                                    Structure</a>
+                                <a href="#customization"
+                                    class="px-4 py-2 rounded-lg text-SlateBlueText dark:text-darktext hover:bg-gray-100 dark:hover:bg-dark_input transition-colors">Customization</a>
+                                <a href="#components"
+                                    class="px-4 py-2 rounded-lg text-SlateBlueText dark:text-darktext hover:bg-gray-100 dark:hover:bg-dark_input transition-colors">JS
+                                    Components</a>
+                                <a href="#colors"
+                                    class="px-4 py-2 rounded-lg text-SlateBlueText dark:text-darktext hover:bg-gray-100 dark:hover:bg-dark_input transition-colors">Design
+                                    Tokens</a>
+                            </nav>
+                        </div>
+                    </aside>
+
+                    <!-- Content -->
+                    <div class="lg:col-span-9 space-y-16">
+                        <div id="intro" class="space-y-6" data-aos="fade-up">
+                            <h1 class="font-bold dark:text-white">Getting Started</h1>
+                            <p class="text-xl text-SlateBlueText dark:text-darktext leading-relaxed">
+                                This website is built with a modular Vanilla JavaScript approach, providing a
+                                "React-like" development experience without the need for complex build tools or
+                                frameworks.
+                            </p>
+                            <div class="bg-IcyBreeze dark:bg-darklight p-8 rounded-22 border-l-4 border-primary">
+                                <p class="font-bold dark:text-white mb-2">💡 Pro Tip</p>
+                                <p class="text-SlateBlueText dark:text-darktext">The site is designed to be highly
+                                    maintainable. All shared UI logic lives in <code
+                                        class="bg-primary/10 px-2 py-0.5 rounded text-primary">common.js</code> and
+                                    shared styles in <code
+                                        class="bg-primary/10 px-2 py-0.5 rounded text-primary">styles.css</code>.</p>
+                            </div>
+                        </div>
+
+                        <div id="structure" class="space-y-6" data-aos="fade-up">
+                            <h2 class="font-bold dark:text-white">File Structure</h2>
+                            <div
+                                class="bg-gray-900 rounded-22 p-8 font-mono text-sm text-green-400 overflow-x-auto shadow-2xl">
+                                <pre>
+converted/
+├── public/
+│   └── images/         # All optimized image assets
+├── common.js           # COMPONENT LOGIC & TAILWIND CONFIG
+├── styles.css           # DESIGN SYSTEM & UTILITIES
+├── index.html          # HOME PORTAL
+├── speakers.html       # GUEST DIRECTORY
+├── schedules.html      # EVENT TIMELINE
+├── blog.html           # INSIGHTS PORTAL
+├── contact.html        # SUPPORT CENTER
+└── documentation.html  # ARCHITECTURE GUIDE</pre>
+                            </div>
+                        </div>
+
+                        <div id="components" class="space-y-6" data-aos="fade-up">
+                            <h2 class="font-bold dark:text-white">Modular Architecture</h2>
+                            <p class="text-lg text-SlateBlueText dark:text-darktext">
+                                We've implemented a custom <code class="dark:text-white font-bold">App</code> object in
+                                JavaScript that handles initialization, theme toggling, and global component injection.
+                            </p>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div
+                                    class="p-6 bg-white dark:bg-darklight rounded-22 shadow-lg border border-gray-100 dark:border-dark_border">
+                                    <h4 class="font-bold dark:text-white mb-2">Static Injection</h4>
+                                    <p class="text-sm text-SlateBlueText dark:text-darktext">Header and footer are
+                                        dynamically loaded into every page from a single source of truth in common.js.
+                                    </p>
+                                </div>
+                                <div
+                                    class="p-6 bg-white dark:bg-darklight rounded-22 shadow-lg border border-gray-100 dark:border-dark_border">
+                                    <h4 class="font-bold dark:text-white mb-2">Stateful Logic</h4>
+                                    <p class="text-sm text-SlateBlueText dark:text-darktext">Modals, mobile menus, and
+                                        theme preferences are managed through a centralized state-like pattern.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="common.js"></script>
+</body>
+
+</html>
